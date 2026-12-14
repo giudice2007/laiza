@@ -1,3 +1,4 @@
+
 document.addEventListener("DOMContentLoaded", () => {
   // Número do WhatsApp
   const WHATSAPP_NUMBER = "5573981134432";
